@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this Arduino library in your project or research, please cite it using the metadata from this file."
+type: software
+title: "USB-Rubber"
+version: 1.0.0
+date-released: 2026-11-28
+url: "https://github.com/salim-mrw/USB-Rubber"
+repository-code: "https://github.com/salim-mrw/USB-Rubber"
+license: MIT
+authors:
+  - family-names: "MRW"
+    given-names: "Salim"
+keywords:
+  - Arduino
+  - USB HID
+  - ATmega32u4
+  - Keyboard Emulation
+  - Embedded Systems
+  - Human-Computer Interaction
+abstract: "Arduino library that allows sending keyboard codes to a computer using simple functions, making it easy to interact with the system efficiently and quickly. Ideal for projects requiring user interface control or interactive applications on ATmega32u4-based boards such as Arduino Leonardo, Micro, and Nano."
