@@ -8,8 +8,8 @@ url: "https://github.com/salim-mrw/USB-Rubber"
 repository-code: "https://github.com/salim-mrw/USB-Rubber"
 license: MIT
 authors:
-  - family-names: "Marwan"
-    given-names: "Salim"
+  - family-names: ""
+    given-names: "Salim Marwan"
 keywords:
   - Arduino
   - USB HID
