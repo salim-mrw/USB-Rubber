@@ -1,5 +1,7 @@
 # USB-Rubber
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613929.svg)](https://doi.org/10.5281/zenodo.24613929)
+
 
 ## Description
 
@@ -113,6 +115,21 @@ void loop(){
   }
 }
 ```
+
+## Citation
+
+If you use this library in your research or project, please cite it using the following metadata:
+
+@software{salim_marwan_2026_usb_rubber,
+  author       = {Marwan, Salim},
+  title        = {USB-Rubber},
+  month        = nov,
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.1},
+  doi          = {10.5281/zenodo.24613929}
+}
+
 
 
 
