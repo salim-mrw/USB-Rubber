@@ -120,18 +120,15 @@ void loop(){
 
 If you use this library in your research or project, please cite it using the following metadata:
 
+```bibtex
 @software{salim_marwan_2026_usb_rubber,
   author       = {Marwan, Salim},
   title        = {USB-Rubber},
-  month        = nov,
-  year         = 2026,
+  month        = apr,
+  year         = 2025,
   publisher    = {Zenodo},
   version      = {v1.0.1},
-  doi          = {10.5281/zenodo.24613929}
+  doi          = {10.5281/zenodo.24613929},
+  url          = {https://doi.org/10.5281/zenodo.24613929}
 }
-
-
-
-
-
-
+```
