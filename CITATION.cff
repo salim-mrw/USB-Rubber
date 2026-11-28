@@ -3,7 +3,7 @@ message: "If you use this Arduino library in your project or research, please ci
 type: software
 title: "USB-Rubber"
 version: 1.0.1
-date-released: 2025-04-19
+date-released: 2026-11-28
 doi: 10.5281/zenodo.24613929
 license: MIT
 authors:
