@@ -2,14 +2,13 @@ cff-version: 1.2.0
 message: "If you use this Arduino library in your project or research, please cite it using the metadata from this file."
 type: software
 title: "USB-Rubber"
-version: 1.0.0
-date-released: 2025-04-19
-url: "https://github.com/salim-mrw/USB-Rubber"
-repository-code: "https://github.com/salim-mrw/USB-Rubber"
+version: 1.0.1
+date-released: 2026-04-19
+doi: 10.5281/zenodo.24613929
 license: MIT
 authors:
-  - family-names: ""
-    given-names: "Salim Marwan"
+  - family-names: "Marwan"
+    given-names: "Salim"
 keywords:
   - Arduino
   - USB HID
