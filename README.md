@@ -2,7 +2,14 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613929.svg)](https://doi.org/10.5281/zenodo.24613929)
 [![PlatformIO Registry](https://badges.registry.platformio.org/packages/salim-mrw/library/usbrubber.svg)](https://registry.platformio.org/libraries/salim-mrw/usbrubber)
-[![arduino-library-badge](https://www.ardu-badge.com/badge/usbrubber.svg?)](https://www.ardu-badge.com/usbrubber)
+[![Arduino Library](https://www.ardu-badge.com/badge/usbrubber.svg?)](https://www.ardu-badge.com/usbrubber)
+[![GitHub release](https://img.shields.io/github/v/release/salim-mrw/USB-Rubber?include_prereleases&style=flat)](https://github.com/salim-mrw/USB-Rubber/releases)
+[![GitHub license](https://img.shields.io/github/license/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/blob/main/LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/network/members)
+[![GitHub issues](https://img.shields.io/github/issues/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/issues)
+[![GitHub last commit](https://img.shields.io/github/last-commit/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/commits/main)
+
 
 
 
