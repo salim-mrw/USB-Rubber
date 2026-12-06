@@ -18,6 +18,9 @@
 [![Code Size](https://img.shields.io/github/languages/code-size/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber)
 [![Repo Size](https://img.shields.io/github/repo-size/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber)
 [![Contributors](https://img.shields.io/github/contributors/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber/graphs/contributors)
+[![GitHub Downloads](https://img.shields.io/github/downloads/salim-mrw/USB-Rubber/total)](https://github.com/salim-mrw/USB-Rubber/releases)
+[![GitHub Watchers](https://img.shields.io/github/watchers/salim-mrw/USB-Rubber?style=social)](https://github.com/salim-mrw/USB-Rubber/watchers)
+
 
 
 
