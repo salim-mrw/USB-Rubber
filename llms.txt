@@ -8,7 +8,7 @@
 - Repository: https://github.com/salim-mrw/USB-Rubber
 - Author: Salim Marwan
 - License: MIT
-- Language: Arduino C++
+- Language: Arduino C
 - Primary purpose: Provide a simple interface for keyboard input in Arduino projects.
 
 ## Supported Hardware
