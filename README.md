@@ -4,6 +4,7 @@
 [![PlatformIO Registry](https://badges.registry.platformio.org/packages/salim-mrw/library/usbrubber.svg)](https://registry.platformio.org/libraries/salim-mrw/usbrubber)
 [![Arduino Library](https://www.ardu-badge.com/badge/usbrubber.svg?)](https://www.ardu-badge.com/usbrubber)
 [![Arduino Library List](https://img.shields.io/badge/Arduino%20Library-usbrubber-00979D?logo=arduino&logoColor=white)](https://www.arduinolibraries.info/libraries/usbrubber)
+[![CodeFactor](https://www.codefactor.io/repository/github/salim-mrw/usb-rubber/badge)](https://www.codefactor.io/repository/github/salim-mrw/usb-rubber)
 
 
 [![GitHub release](https://img.shields.io/github/v/release/salim-mrw/USB-Rubber?include_prereleases&style=flat)](https://github.com/salim-mrw/USB-Rubber/releases)
