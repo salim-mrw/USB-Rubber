@@ -2,13 +2,6 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613929.svg)](https://doi.org/10.5281/zenodo.24613929)
 [![PlatformIO Registry](https://badges.registry.platformio.org/packages/salim-mrw/library/usbrubber.svg)](https://registry.platformio.org/libraries/salim-mrw/usbrubber)
-[![Arduino Library](https://ardu-badge.com?)](https://ardu-badge.com)
-[![GitHub release](https://shields.io)](https://github.com)
-[![GitHub license](https://shields.io)](https://github.com)
-[![GitHub stars](https://shields.io)](https://github.com)
-[![GitHub forks](https://shields.io)](https://github.com)
-[![GitHub issues](https://shields.io)](https://github.com)
-[![GitHub last commit](https://shields.io)](https://github.com)
 
 
 
