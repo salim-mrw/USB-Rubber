@@ -14,6 +14,11 @@
 [![GitHub last commit](https://img.shields.io/github/last-commit/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/commits/main)
 [![Supported Boards](https://img.shields.io/badge/Boards-Leonardo%20%7C%20Micro%20%7C%20ATmega32u4-blue)](https://github.com/salim-mrw/USB-Rubber)
 [![USB HID](https://img.shields.io/badge/USB-Native%20HID-success)](https://github.com/salim-mrw/USB-Rubber)
+[![Top Language](https://img.shields.io/github/languages/top/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber)
+[![Code Size](https://img.shields.io/github/languages/code-size/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber)
+[![Repo Size](https://img.shields.io/github/repo-size/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber)
+[![Contributors](https://img.shields.io/github/contributors/salim-mrw/USB-Rubber)](https://github.com/salim-mrw/USB-Rubber/graphs/contributors)
+
 
 
 
