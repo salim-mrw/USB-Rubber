@@ -3,6 +3,12 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24613929.svg)](https://doi.org/10.5281/zenodo.24613929)
 [![PlatformIO Registry](https://badges.registry.platformio.org/packages/salim-mrw/library/usbrubber.svg)](https://registry.platformio.org/libraries/salim-mrw/usbrubber)
 
+![License](https://shields.io)
+![Release](https://shields.io)
+![Stars](https://shields.io)
+![Language](https://shields.io)
+
+
 
 ## Description
 
