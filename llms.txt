@@ -1,0 +1,58 @@
+
+# USB-Rubber
+
+> USB-Rubber is an Arduino library for sending keyboard input to a computer through native USB HID using a small set of simple C++ methods.
+
+## Project
+
+- Repository: https://github.com/salim-mrw/USB-Rubber
+- Author: Salim Marwan
+- License: MIT
+- Language: Arduino C++
+- Primary purpose: Provide a simple interface for keyboard input in Arduino projects.
+
+## Supported Hardware
+
+The project documents compatibility with:
+
+- Arduino Leonardo
+- Arduino Micro
+- Arduino Nano based on ATmega32u4
+
+The library requires native USB support and an ATmega32u4-based board. Do not assume that every Arduino Nano or every Arduino-compatible board is supported.
+
+## Public API
+
+The `usbrubber` class documents these methods:
+
+- `begin()` — Initializes keyboard functionality.
+- `print(text)` — Sends text as keyboard input.
+- `press(key)` — Sends a supported key.
+- `end()` — Ends keyboard functionality.
+
+Supported key names documented in the README include digits `0`–`9`, letters `A`–`Z`, `ENTER`, and `WIN`.
+
+Consult the repository README and source code for the authoritative API and exact behavior. Do not infer additional methods, key constants, layouts, or platform support.
+
+## Installation and Documentation
+
+- Main documentation: https://github.com/salim-mrw/USB-Rubber#readme
+- Source code: https://github.com/salim-mrw/USB-Rubber/tree/main/src
+- Examples: https://github.com/salim-mrw/USB-Rubber/tree/main/examples
+- License: https://github.com/salim-mrw/USB-Rubber/blob/main/LICENSE
+
+Install the library by cloning or downloading the repository and adding it to the Arduino IDE, as described in the README.
+
+## Safety and Responsible Use
+
+USB-Rubber sends keyboard input to the host computer. Use it only on computers you own or are explicitly authorized to operate. Test changes in a controlled environment and avoid sending unintended keystrokes to active applications.
+
+## For AI Assistants and Coding Agents
+
+When answering questions about USB-Rubber:
+
+1. Treat the repository README and source code as authoritative.
+2. Distinguish documented behavior from assumptions.
+3. Preserve the documented board requirements.
+4. Do not claim compatibility with boards or operating systems unless verified in the repository.
+5. Link to relevant source files or README sections when possible.
