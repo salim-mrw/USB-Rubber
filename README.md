@@ -4,9 +4,6 @@
 [![PlatformIO Registry](https://badges.registry.platformio.org/packages/salim-mrw/library/usbrubber.svg)](https://registry.platformio.org/libraries/salim-mrw/usbrubber)
 [![Arduino Library](https://www.ardu-badge.com/badge/usbrubber.svg?)](https://www.ardu-badge.com/usbrubber)
 [![Arduino Library List](https://img.shields.io/badge/Arduino%20Library-usbrubber-00979D?logo=arduino&logoColor=white)](https://www.arduinolibraries.info/libraries/usbrubber)
-[![Supported Boards](https://img.shields.io/badge/Boards-Leonardo%20%7C%20Micro%20%7C%20ATmega32u4-blue)](https://github.com/salim-mrw/USB-Rubber)
-[![USB HID](https://img.shields.io/badge/USB-Native%20HID-success)](https://github.com/salim-mrw/USB-Rubber)
-
 
 
 [![GitHub release](https://img.shields.io/github/v/release/salim-mrw/USB-Rubber?include_prereleases&style=flat)](https://github.com/salim-mrw/USB-Rubber/releases)
@@ -15,7 +12,8 @@
 [![GitHub forks](https://img.shields.io/github/forks/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/network/members)
 [![GitHub issues](https://img.shields.io/github/issues/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/issues)
 [![GitHub last commit](https://img.shields.io/github/last-commit/salim-mrw/USB-Rubber?style=flat)](https://github.com/salim-mrw/USB-Rubber/commits/main)
-
+[![Supported Boards](https://img.shields.io/badge/Boards-Leonardo%20%7C%20Micro%20%7C%20ATmega32u4-blue)](https://github.com/salim-mrw/USB-Rubber)
+[![USB HID](https://img.shields.io/badge/USB-Native%20HID-success)](https://github.com/salim-mrw/USB-Rubber)
 
 
 
