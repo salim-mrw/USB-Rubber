@@ -8,8 +8,6 @@
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=salim-mrw_USB-Rubber&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=salim-mrw_USB-Rubber)
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/salim-mrw/usb-rubber?utm_source=readme&utm_medium=badge)
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/salim-mrw/USB-Rubber)
-
 
 
 [![GitHub release](https://img.shields.io/github/v/release/salim-mrw/USB-Rubber?include_prereleases&style=flat)](https://github.com/salim-mrw/USB-Rubber/releases)
