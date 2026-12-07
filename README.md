@@ -6,6 +6,7 @@
 [![Arduino Library List](https://img.shields.io/badge/Arduino%20Library-usbrubber-00979D?logo=arduino&logoColor=white)](https://www.arduinolibraries.info/libraries/usbrubber)
 [![CodeFactor](https://www.codefactor.io/repository/github/salim-mrw/usb-rubber/badge)](https://www.codefactor.io/repository/github/salim-mrw/usb-rubber)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=salim-mrw_USB-Rubber&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=salim-mrw_USB-Rubber)
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/salim-mrw/USB-Rubber)
 [![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/salim-mrw/usb-rubber?utm_source=readme&utm_medium=badge)
 
 
